@@ -1,0 +1,102 @@
+{
+ "log": {
+  "raw_rows": 101649,
+  "after_dedupe": 100643,
+  "neg_qty_dropped": 1006,
+  "missing_price": 2993,
+  "clean_rows": 99637,
+  "total_revenue": 7198966
+ },
+ "top_cat": "Electronics",
+ "top_cat_share": 41.6,
+ "best_month": "2025-12",
+ "best_month_rev": 939724,
+ "worst_month": "2025-02",
+ "worst_month_rev": 468377,
+ "nd_share": 25.6,
+ "top_country": "US",
+ "top_country_share": 36.8,
+ "champ_cust_share": 24.9,
+ "champ_rev_share": 40.0,
+ "disc_aov": {
+  "0": 74.87,
+  "5": 71.01,
+  "10": 67.8,
+  "20": 59.48
+ },
+ "cat_table": [
+  {
+   "category": "Electronics",
+   "revenue": 2997163.7,
+   "orders": 18090,
+   "aov": 165.7
+  },
+  {
+   "category": "Home & Kitchen",
+   "revenue": 1358903.3,
+   "orders": 21931,
+   "aov": 62.0
+  },
+  {
+   "category": "Fashion",
+   "revenue": 1251055.4,
+   "orders": 23911,
+   "aov": 52.3
+  },
+  {
+   "category": "Sports",
+   "revenue": 926022.6,
+   "orders": 12081,
+   "aov": 76.7
+  },
+  {
+   "category": "Beauty",
+   "revenue": 474533.5,
+   "orders": 13796,
+   "aov": 34.4
+  },
+  {
+   "category": "Books",
+   "revenue": 191287.2,
+   "orders": 9828,
+   "aov": 19.5
+  }
+ ],
+ "seg_table": [
+  {
+   "segment": "Champions",
+   "customers": 5426,
+   "revenue": 2880638.3,
+   "rev_share_%": 40.0,
+   "cust_share_%": 24.9
+  },
+  {
+   "segment": "At risk (were good)",
+   "customers": 3962,
+   "revenue": 1703250.6,
+   "rev_share_%": 23.7,
+   "cust_share_%": 18.2
+  },
+  {
+   "segment": "Lapsed",
+   "customers": 6835,
+   "revenue": 1351816.6,
+   "rev_share_%": 18.8,
+   "cust_share_%": 31.4
+  },
+  {
+   "segment": "Loyal / Active",
+   "customers": 3966,
+   "revenue": 995631.9,
+   "rev_share_%": 13.8,
+   "cust_share_%": 18.2
+  },
+  {
+   "segment": "New / Low",
+   "customers": 1584,
+   "revenue": 267628.3,
+   "rev_share_%": 3.7,
+   "cust_share_%": 7.3
+  }
+ ]
+}
